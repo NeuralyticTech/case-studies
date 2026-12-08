@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Sans:wght@300;400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;background:#1a1a1a}
+  a{color:inherit}
+  .doc{
+    font-family:'IBM Plex Sans',system-ui,sans-serif;
+    color:#141414;background:#f6f3ec;
+    max-width:1100px;margin:0 auto;
+    padding:56px 56px 80px;
+    font-size:15px;line-height:1.55;
+    box-sizing:border-box;
+  }
+  .doc *{box-sizing:border-box}
+  .mono{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+  .disp{font-family:'Space Grotesk',sans-serif;letter-spacing:-.02em}
+  .rule{border-top:1px solid #141414}
+  .zoom{cursor:zoom-in;transition:transform .2s ease,filter .2s ease;position:relative}
+  .zoom:hover{filter:brightness(1.04)}
+  .zoom::after{
+    content:"⤢ click to enlarge";
+    position:absolute;right:8px;bottom:8px;
+    font:500 10px/1 'IBM Plex Mono',monospace;
+    letter-spacing:.08em;text-transform:uppercase;
+    background:rgba(20,20,20,.78);color:#f6f3ec;
+    padding:6px 8px;border-radius:2px;
+    opacity:0;transition:opacity .2s ease;pointer-events:none;
+  }
+  .zoom:hover::after{opacity:1}
+  @media (max-width:780px){
+    .doc{padding:28px 20px 60px;font-size:14px}
+    .row2,.row3,.row4,.row5{grid-template-columns:1fr !important}
+    .masthead{flex-direction:column;align-items:flex-start !important;gap:6px}
+  }
+</style>
+</helmet>
+
+<article class="doc">
+
+  <!-- Masthead -->
+  <header class="masthead rule" style="display:flex;justify-content:space-between;align-items:baseline;border-top:0;border-bottom:1px solid #141414;padding-bottom:14px">
+    <div style="display:flex;align-items:baseline;gap:18px">
+      
+      <span class="mono" style="color:#6b6760">Case study · 01 / 2027</span>
+    </div>
+    <span class="mono" style="color:#6b6760">Auraya Systems · GrowthOS</span>
+  </header>
+
+  <!-- Title -->
+  <section style="display:grid;grid-template-columns:1.4fr 1fr;gap:40px;margin-top:40px" class="row2">
+    <div>
+      
+      <h1 class="disp" style="font-size:52px;line-height:1;font-weight:600;margin:0 0 20px;letter-spacing:-.035em">A tired $15K retainer, became a weekly AI intelligence engine for voice-biometrics company.</h1>
+      <p style="margin:0;font-size:17px;line-height:1.55;color:#2a2a2a;max-width:52ch">
+        Auraya Systems sells voice biometrics into banks, government and contact centres; a market where deepfake fraud and new regulation shift the conversation month to month. I reshaped the Pounce retainer into a six-month AI programme. The centrepiece is <b>GrowthOS</b>: a Monday-morning engine that scans the market, scores what matters and feeds triage, SEO, content and social, alongside a full website rebuild.
+      </p>
+    </div>
+
+    <aside style="background:#141414;color:#f6f3ec;padding:26px 28px;display:flex;flex-direction:column;gap:16px;font-size:14px">
+      <div>
+        <div class="mono" style="color:#8a8680;font-size:10px">Client</div>
+        <div style="margin-top:4px">Auraya Systems · Sydney</div>
+        <div style="color:#b8b4ad;font-size:13px">Voice biometrics · ArmorVox engine</div>
+      </div>
+      <div>
+        <div class="mono" style="color:#8a8680;font-size:10px">Engagement</div>
+        <div style="margin-top:4px">A$15K / month retainer, reshaped into a 6-month AI transformation trial</div>
+        <div style="color:#b8b4ad;font-size:13px">Mid 2026 → present</div>
+      </div>
+      <div>
+        <div class="mono" style="color:#8a8680;font-size:10px">My role</div>
+        <div style="margin-top:4px">Concept, research, product build, website build lead (~90% hands-on), client sale &amp; ongoing delivery</div>
+      </div>
+      <div>
+        <div class="mono" style="color:#8a8680;font-size:10px">Stack</div>
+        <div style="margin-top:4px;color:#dcd8d0;font-size:13px">Claude Code (scheduled) · Next.js · Supabase · Vercel · GitHub Actions · Strapi · Asana + Drive · Figma MCP</div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- Problem + Use case -->
+  <section style="display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:48px" class="row2">
+    <div>
+      <div class="mono" style="color:#b24a1a;margin-bottom:8px">01 · The problem</div>
+      <p style="margin:0">When I joined Pounce in May 2026 as Head of AI, the Auraya retainer was delivering mediocre results. The work was old school: basic SEO updates, a monthly batch of social posts that underperformed, and content edits to an outdated WordPress site. Hours reported each week; poor performance glossed over. I proposed turning the budget into an ongoing AI transformation programme. Auraya agreed to a six-month trial.</p>
+    </div>
+    <div>
+      <div class="mono" style="color:#b24a1a;margin-bottom:8px">02 · The use case</div>
+      <p style="margin:0">Every piece of content, SEO change and social post should be driven by what is happening in the voice-biometrics market <i>that week</i>. Each Monday an AI engine scans the market and the account, then packages its findings as one weekly report - the <b><span style="font-weight: normal;">"drop"</span></b>. The team triages it; approved ideas go to the client; signed-off ideas are written and shipped.</p>
+    </div>
+  </section>
+
+  <!-- Hero image -->
+  <figure style="margin:48px 0 0">
+    <div style="background:#141414;border-radius:8px 8px 0 0;padding:10px 14px;display:flex;align-items:center;gap:8px">
+      <span style="width:11px;height:11px;border-radius:50%;background:#ff5f57"></span>
+      <span style="width:11px;height:11px;border-radius:50%;background:#febc2e"></span>
+      <span style="width:11px;height:11px;border-radius:50%;background:#28c840"></span>
+      <span class="mono" style="color:#8a8680;margin-left:16px;font-size:11px">app.pounce.agency / growth-os / auraya / weekly-report</span>
+    </div>
+    <div class="zoom" onClick="{{ openImg }}" data-src="uploads/Screenshot 2026-12-07 at 2.06.29 pm.png" style="border:1px solid #141414;border-top:0;overflow:hidden;background:#fff">
+      <img src="uploads/Screenshot 2026-12-07 at 2.06.29 pm.png" alt="Weekly Operating System Report — internal view" style="width:100%;display:block">
+    </div>
+    <figcaption class="mono" style="color:#6b6760;margin-top:10px;display:flex;justify-content:space-between">
+      <span>Fig. 01 — Internal weekly drop · triage view</span>
+      <span>AGENCY-ONLY · ROW-LEVEL SECURITY</span>
+    </figcaption>
+  </figure>
+
+  <!-- What we built -->
+  <section style="margin-top:56px">
+    <div class="mono" style="color:#b24a1a;margin-bottom:14px">03 · What we built</div>
+    <div class="row5" style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px">
+      <div style="border:1px solid #141414;padding:14px 16px">
+        <div class="disp" style="font-weight:700;font-size:20px">01</div>
+        <div class="mono" style="font-size:10px;margin-top:4px">The brain</div>
+        <p style="margin:8px 0 0;font-size:13px;line-height:1.45">24 mo of SEO + traffic, product terms, competitor set, source registry. Seeded an industry report.</p>
+      </div>
+      <div style="border:1px solid #141414;padding:14px 16px;background:#141414;color:#f6f3ec">
+        <div class="disp" style="font-weight:700;font-size:20px">02</div>
+        <div class="mono" style="font-size:10px;margin-top:4px;color:#dcd8d0">Weekly engine</div>
+        <p style="margin:8px 0 0;font-size:13px;line-height:1.45">Monday Claude Code run. Reads brief + past drops, gathers Asana/Drive/web, scores 1–10, drops &lt;5.</p>
+      </div>
+      <div style="border:1px solid #141414;padding:14px 16px">
+        <div class="disp" style="font-weight:700;font-size:20px">03</div>
+        <div class="mono" style="font-size:10px;margin-top:4px">Dashboard</div>
+        <p style="margin:8px 0 0;font-size:13px;line-height:1.45">One Next.js app, two views: Pounce triage and a server-filtered client view.</p>
+      </div>
+      <div style="border:1px solid #141414;padding:14px 16px">
+        <div class="disp" style="font-weight:700;font-size:20px">04</div>
+        <div class="mono" style="font-size:10px;margin-top:4px">Triage teaches</div>
+        <p style="margin:8px 0 0;font-size:13px;line-height:1.45">Progress / ignore / remember reweights the engine: progressed rises, ignored falls away.</p>
+      </div>
+      <div style="border:1px solid #141414;padding:14px 16px">
+        <div class="disp" style="font-weight:700;font-size:20px">05</div>
+        <div class="mono" style="font-size:10px;margin-top:4px">Website rebuild</div>
+        <p style="margin:8px 0 0;font-size:13px;line-height:1.45">Off WordPress onto Next.js + Strapi. Design system piped through the Figma MCP server.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots gallery -->
+  <section class="row4" style="margin-top:28px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px">
+    <figure class="zoom" onClick="{{ openImg }}" data-src="uploads/Screenshot 2026-12-07 at 2.06.44 pm.png" style="margin:0;overflow:hidden;aspect-ratio:16/10;background:#f0ece4">
+      <img src="uploads/Screenshot 2026-12-07 at 2.06.44 pm.png" alt="Client account dashboard" style="width:100%;height:100%;object-fit:cover;object-position:top left;display:block">
+    </figure>
+    <figure class="zoom" onClick="{{ openImg }}" data-src="uploads/Screenshot 2026-12-07 at 2.07.31 pm.png" style="margin:0;overflow:hidden;aspect-ratio:16/10;background:#f0ece4">
+      <img src="uploads/Screenshot 2026-12-07 at 2.07.31 pm.png" alt="Intelligence — this week in brief" style="width:100%;height:100%;object-fit:cover;object-position:top left;display:block">
+    </figure>
+    <figure class="zoom" onClick="{{ openImg }}" data-src="uploads/Screenshot 2026-12-07 at 2.08.21 pm.png" style="margin:0;overflow:hidden;aspect-ratio:16/10;background:#f0ece4">
+      <img src="uploads/Screenshot 2026-12-07 at 2.08.21 pm.png" alt="Opportunity card with triage" style="width:100%;height:100%;object-fit:cover;object-position:top left;display:block">
+    </figure>
+    <figure class="zoom" onClick="{{ openImg }}" data-src="uploads/Screenshot 2026-12-07 at 2.08.32 pm.png" style="margin:0;overflow:hidden;aspect-ratio:16/10;background:#f0ece4">
+      <img src="uploads/Screenshot 2026-12-07 at 2.08.32 pm.png" alt="Asana tasks surfaced in the drop" style="width:100%;height:100%;object-fit:cover;object-position:top left;display:block">
+    </figure>
+  </section>
+  <div class="mono" style="color:#6b6760;margin-top:8px;font-size:11px">Fig. 02 — Client dashboard · intelligence digest · opportunity triage · live Asana + Drive · click any to enlarge</div>
+
+  <!-- Website rebuild + perf -->
+  <section class="row2" style="margin-top:56px;display:grid;grid-template-columns:1.55fr 1fr;gap:32px;align-items:start">
+    <div>
+      <div class="mono" style="color:#b24a1a;margin-bottom:8px">04 · Website, rebuilt within retainer</div>
+      <p style="margin:0 0 16px;font-size:15px">Once GrowthOS was running we moved Auraya off WordPress onto a custom Next.js front end with a cloud Strapi CMS. Rather than designing every page flat, I built a design system with a designer and copywriter, hand-designed a few hero pages in Figma, and piped them straight into code via the Figma MCP server.</p>
+
+      <div style="position:relative;width:100%;padding-right:90px">
+        <div style="width:100%">
+          <div style="background:#1d1d1f;padding:12px 12px 14px;border-radius:10px 10px 3px 3px;box-shadow:0 1px 0 rgba(255,255,255,.12) inset">
+            <div class="zoom" onClick="{{ openImg }}" data-src="uploads/Screenshot 2026-12-07 at 2.10.28 pm.png" style="aspect-ratio:16/10;overflow:hidden;background:#0b4a8f;border-radius:3px;position:relative">
+              <div style="position:absolute;top:0;left:50%;transform:translateX(-50%);width:16%;height:9px;background:#1d1d1f;border-radius:0 0 5px 5px;z-index:2"></div>
+              <img src="uploads/Screenshot 2026-12-07 at 2.10.28 pm.png" alt="Auraya homepage — 15&quot; laptop" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block">
+            </div>
+          </div>
+          <div style="height:13px;background:linear-gradient(180deg,#c9ccd1,#9a9ea4 60%,#7d8086);clip-path:polygon(2% 0,98% 0,100% 100%,0 100%);border-radius:0 0 5px 5px;position:relative">
+            <div style="position:absolute;top:0;left:50%;transform:translateX(-50%);width:16%;height:4px;background:#7a7d83;border-radius:0 0 4px 4px"></div>
+          </div>
+          <div style="height:5px;background:radial-gradient(ellipse at center,rgba(0,0,0,.28),transparent 70%);margin:2px auto 0;width:92%"></div>
+        </div>
+
+        <div class="zoom" onClick="{{ openImg }}" data-src="uploads/Screenshot 2026-12-07 at 2.09.44 pm.png" style="position:absolute;right:0;bottom:-10px;width:22%;background:#1d1d1f;padding:5px;border-radius:16px;box-shadow:0 1px 0 rgba(255,255,255,.12) inset,-4px 8px 14px rgba(0,0,0,.35)">
+          <div style="aspect-ratio:9/19.5;overflow:hidden;background:#0b4a8f;border-radius:12px;position:relative">
+            <img src="uploads/Screenshot 2026-12-07 at 2.09.44 pm.png" alt="Deepfake protection — iPhone Pro Max" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block">
+            <div style="position:absolute;top:5px;left:50%;transform:translateX(-50%);width:36%;height:9px;background:#000;border-radius:6px"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:#141414;color:#f6f3ec;padding:18px 20px;display:flex;flex-direction:column;gap:14px">
+      <div>
+        <div class="mono" style="color:#8a8680;font-size:10px">Lighthouse · aurayasystems.com · PageSpeed Insights</div>
+        <div class="disp" style="font-weight:600;font-size:20px;margin-top:2px;letter-spacing:-.02em">Site performance, before &amp; after</div>
+      </div>
+
+      <!-- Desktop block -->
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #2a2a2a;padding-bottom:4px;margin-bottom:8px">
+          <span class="mono" style="font-size:11px;color:#dcd8d0">Desktop</span>
+          <span class="mono" style="font-size:9px;color:#6b6760">21 Aug → 7 Dec</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px">
+          <div><div class="mono" style="color:#8a8680;font-size:9px">Performance</div><div class="disp" style="font-size:13px;font-weight:600;margin-top:2px"><span style="color:#f59e0b">63</span> <span style="color:#6b6760">→</span> <span style="color:#4ade80">100</span></div></div>
+          <div><div class="mono" style="color:#8a8680;font-size:9px">Accessibility</div><div class="disp" style="font-size:13px;font-weight:600;margin-top:2px"><span style="color:#4ade80">92</span> <span style="color:#6b6760">→</span> <span style="color:#4ade80">100</span></div></div>
+          <div><div class="mono" style="color:#8a8680;font-size:9px">Best Pract.</div><div class="disp" style="font-size:13px;font-weight:600;margin-top:2px"><span style="color:#f59e0b">54</span> <span style="color:#6b6760">→</span> <span style="color:#4ade80">100</span></div></div>
+          <div><div class="mono" style="color:#8a8680;font-size:9px">SEO</div><div class="disp" style="font-size:13px;font-weight:600;margin-top:2px"><span style="color:#4ade80">100</span> <span style="color:#6b6760">→</span> <span style="color:#4ade80">100</span></div></div>
+        </div>
+      </div>
+
+      <!-- Mobile block -->
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #2a2a2a;padding-bottom:4px;margin-bottom:8px">
+          <span class="mono" style="font-size:11px;color:#dcd8d0">Mobile</span>
+          <span class="mono" style="font-size:9px;color:#6b6760">21 Aug → 7 Dec</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px">
+          <div><div class="mono" style="color:#8a8680;font-size:9px">Performance</div><div class="disp" style="font-size:13px;font-weight:600;margin-top:2px"><span style="color:#f59e0b">57</span> <span style="color:#6b6760">→</span> <span style="color:#4ade80">96</span></div></div>
+          <div><div class="mono" style="color:#8a8680;font-size:9px">Accessibility</div><div class="disp" style="font-size:13px;font-weight:600;margin-top:2px"><span style="color:#4ade80">93</span> <span style="color:#6b6760">→</span> <span style="color:#4ade80">100</span></div></div>
+          <div><div class="mono" style="color:#8a8680;font-size:9px">Best Pract.</div><div class="disp" style="font-size:13px;font-weight:600;margin-top:2px"><span style="color:#f59e0b">77</span> <span style="color:#6b6760">→</span> <span style="color:#4ade80">100</span></div></div>
+          <div><div class="mono" style="color:#8a8680;font-size:9px">SEO</div><div class="disp" style="font-size:13px;font-weight:600;margin-top:2px"><span style="color:#4ade80">100</span> <span style="color:#6b6760">→</span> <span style="color:#4ade80">100</span></div></div>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px 18px;padding-top:12px;border-top:1px solid #2a2a2a">
+        <div><div class="mono" style="color:#8a8680;font-size:10px">LCP desktop</div><div class="disp" style="font-size:16px;font-weight:600;margin-top:2px">2.1s → 0.3s</div></div>
+        <div><div class="mono" style="color:#8a8680;font-size:10px">LCP mobile</div><div class="disp" style="font-size:16px;font-weight:600;margin-top:2px">7.4s → 1.4s</div></div>
+        <div><div class="mono" style="color:#8a8680;font-size:10px">Agentic browsing</div><div class="disp" style="font-size:16px;font-weight:600;margin-top:2px">2/3 → 3/3</div></div>
+        <div><div class="mono" style="color:#8a8680;font-size:10px">npm vulns</div><div class="disp" style="font-size:16px;font-weight:600;margin-top:2px">18 → 0</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outcomes + Next + Role -->
+  <section class="row3" style="margin-top:72px;display:grid;grid-template-columns:1.15fr 0.9fr 0.95fr;gap:28px">
+    <div>
+      <div class="mono" style="color:#b24a1a;margin-bottom:8px">05 · Outcomes to date</div>
+      <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;line-height:1.45">
+        
+        <li>Content tied to source and relevance score; posts and site updates respond to real market moves.</li>
+        <li>New website delivered inside retainer, from a design system, not page-by-page mocks.</li>
+        <li>Client dashboard built and tested; server-enforced filtering; ready for Auraya to log in.</li>
+        <li>Renewal conversation is about where the platform goes next.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="mono" style="color:#b24a1a;margin-bottom:8px">06 · What comes next</div>
+      <p style="margin:0 0 8px;line-height:1.45">2027 phase wires the dashboard into the CMS: SEO recommendations draft straight into Strapi and wait for a single human sign-off.</p>
+      <p style="margin:0;line-height:1.45">Then HubSpot CRM + GA4 feed the engine, so it can propose site improvements from how visitors and leads behave. The sandwich stays: people decide what goes live.</p>
+    </div>
+    <aside style="background:#0b4a8f;color:#f6f3ec;padding:18px 20px;display:flex;flex-direction:column;justify-content:space-between;gap:14px">
+      <div>
+        <div class="mono" style="color:#a9c4e6;font-size:10px">My role</div>
+        <p style="margin:6px 0 0;font-size:13px;line-height:1.5">I conceived GrowthOS, did the research, built the dashboard and engine myself, and sold it to the client. On the website I led the build and wrote ~90% myself, with one backend dev on the CMS and a designer + copywriter on the design system. I still run the weekly cycle.</p>
+      </div>
+      <div class="mono" style="font-size:10px;color:#a9c4e6;border-top:1px solid #2a5a9f;padding-top:8px">Sean · Head of AI · Pounce</div>
+    </aside>
+  </section>
+
+  <footer class="rule mono" style="display:flex;justify-content:space-between;align-items:baseline;padding-top:16px;margin-top:56px;color:#6b6760">
+    <span>Auraya × Pounce · GrowthOS</span>
+    <span>End · tap any image to enlarge</span>
+  </footer>
+
+</article>
+
+<!-- Lightbox -->
+<sc-if value="{{ lightboxOpen }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed;inset:0;background:rgba(10,10,10,0.92);display:flex;align-items:center;justify-content:center;z-index:9999;cursor:zoom-out;padding:20px" onClick="{{ closeImg }}">
+    <img src="{{ activeSrc }}" alt="" style="max-width:94vw;max-height:92vh;object-fit:contain;box-shadow:0 20px 60px rgba(0,0,0,.6);cursor:zoom-out">
+    <button onClick="{{ closeImg }}" style="position:fixed;top:18px;right:22px;background:rgba(246,243,236,.12);color:#f6f3ec;border:1px solid rgba(246,243,236,.3);font:500 12px/1 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;padding:10px 14px;border-radius:2px;cursor:pointer;backdrop-filter:blur(4px)">Close ✕</button>
+  </div>
+</sc-if>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { activeSrc: '' };
+
+  componentDidMount() {
+    this._onKey = (e) => {
+      if (e.key === 'Escape') this.setState({ activeSrc: '' });
+    };
+    window.addEventListener('keydown', this._onKey);
+  }
+  componentWillUnmount() {
+    window.removeEventListener('keydown', this._onKey);
+  }
+
+  openImg = (e) => {
+    const el = e.currentTarget.closest('[data-src]') || e.currentTarget;
+    const src = el.getAttribute('data-src');
+    if (src) this.setState({ activeSrc: src });
+  };
+
+  closeImg = (e) => {
+    e.stopPropagation();
+    this.setState({ activeSrc: '' });
+  };
+
+  renderVals() {
+    return {
+      activeSrc: this.state.activeSrc,
+      lightboxOpen: !!this.state.activeSrc,
+      openImg: this.openImg,
+      closeImg: this.closeImg,
+    };
+  }
+}
+</script>
+</body>
+</html>
